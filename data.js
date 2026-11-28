@@ -166,7 +166,7 @@ Spotify：https://open.spotify.com/intl-ja/artist/1a0pqNzx6ILvOkTcu8PJnF
     youtubeId: "0ORLjGAvdT4",
     thumbnail: "images/122.jpg",
     credit: "Artwork: あーきとれーぶ",
-    roles: ["director", "animation", "editing"],
+    roles: ["director", "animation", "editing", "illustration"],
     description: `どうも、温泉同好会です。
 6人体制最後のアルバムです。
 
