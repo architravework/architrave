@@ -161,6 +161,74 @@ Spotify：https://open.spotify.com/intl-ja/artist/1a0pqNzx6ILvOkTcu8PJnF
 @yoru_younagi`
   },
   {
+    title: "ボカロP温泉同好会 presents『源泉掛け流しvol.2 〜夢現〜』XFD【ボーマス64】",
+    year: 2026,
+    youtubeId: "0ORLjGAvdT4",
+    thumbnail: "images/122.jpg",
+    credit: "Artwork: あーきとれーぶ",
+    roles: ["director", "animation", "editing"],
+    description: `どうも、温泉同好会です。
+6人体制最後のアルバムです。
+
+2026/11/28(土)開催
+THE VOC@LOiD M@STER６４にて頒布
+
+- サークル配置 -
+「温泉同好会」 A29,30
+
+- 曲数 -
+全24曲
+
+- 価格 -
+￥2,500
+
+- 収録曲 -
+1.18:00
+2.宵街熱景 / ぐりーん
+3.ごーるでんたいむSP / 竹椅子
+4.お前が殺したんだ / 灯遠
+5.夜と修羅 /シシド
+6.月影に抱かれて / ぐりーん
+7.0:00
+8.マヤ /ヤマモトガク
+9.れでぃおてぃっくらぶ / 竹椅子
+10.きもだめし /ヤマモトガク
+11.誰もいないとうれしい / シシド
+12.薄明のマーメイド / 灯遠
+13.06:00
+14.ばっどもーにんぐは続く　/竹椅子
+15.人がおおいとかなしい　/シシド
+16.SUNNY /ヤマモトガク
+17.光の底で、息をする / ぐりーん
+18.明日目が覚めたら / 灯遠
+19.12:00
+20.揺蕩う燕はメランコリー / シシド
+21.リヒトレーゲン / 灯遠
+22.Clape Flake Shake / ぐりーん
+23.どらごんふらい / 竹椅子
+24.夜祭 / ヤマモトガク
+
+/Music
+ヤマモトガク
+https://twitter.com/Peeeeg_444
+ぐりーん
+https://twitter.com/Velvet_Prelude
+シシド
+https://twitter.com/shishido_4410
+竹椅子
+https://twitter.com/take_wantsalmon
+灯遠
+https://twitter.com/nico_Twilight
+
+
+/Artwork
+あーきとれーぶ
+https://twitter.com/architrave123
+
+Presented by 温泉同好会
+https://twitter.com/onsen_onmyou`
+  },
+  {
     title: "kiyu「ジュリエット」Official Music Video",
     year: 2026,
     youtubeId: "vo3qug1HFXs",
@@ -352,6 +420,132 @@ X：https://x.com/kanonsgz0
 TikTok：https://www.tiktok.com/@piano.kanon3
 
 #vocaloid #vocaloPost #vocanew #初音ミク`
+  },
+  {
+    title: "メタリックセイメイ「デイジークレイジー」Music Video",
+    year: 2026,
+    youtubeId: "Bt9rnIVWa-8",
+    thumbnail: "images/123.jpg",
+    credit: "Music & Lyrics: りっくん / Arranged by: メタリックセイメイ & Ayumi \"Ojo\" Matsui / Illustration & Movie: あーきとれーぶ",
+    roles: ["director", "editing", "illustration"],
+    description: `メタリックセイメイ「デイジークレイジー」Music Video
+
+────────────────────
+
+待って止まってキミの3秒間
+頭の中の恋愛の細胞が！
+
+経って回ってボクの掌握感
+頭の中の曖昧な才能が！？
+
+顔火照ってるよ
+ボクに、惚れてんの？
+でも見惚れてるよ
+ボクはだってもう虜さ
+だからキミもそうじゃなきゃ困るんだよ
+
+笑ってる顔が見たくて
+困ってる顔も愛しくて
+感じてる姿ボクだけに
+全部全部全部見せてほしいの
+
+Baby Baby キミのために話をしよう 後悔しないように
+Baby Baby Baby 愛のうたずっと ボクは今でも恋してるBaby
+
+現に常に愛してるBaby 
+ホンキでするつもりなの ByeBye
+四六時中 ボクのことしか考えられなくなってもいいの？
+
+千年万年 キミのうた
+年々流行って残れば
+永遠かもね キモチだけは
+何年経っても愛しているよ
+
+会ってかまってキミの休日が
+ボクとの時間だけで埋まります
+ヤッて触ってボクの充実が
+キミとのものだけで満たされます
+
+顔火照ってるよ
+なに？照れてんの？
+でも魅入ってるよ
+ボクはとっくにもう虜さ
+だからキミもそうなってると思うんだよ
+
+照れるとレンズ抑える手と
+拗ねを表現してる身体と
+あまりに好きで仕方ない顔で
+ドキドキドキドキさせて欲しいの
+
+Rainy Rainy キミの胸に話をしよう 
+雨降らないように
+Crazy Crazy Crazy 恋のうたずっと 
+どっかおかしくなっちゃうよBaby
+ボクのせいにしていいよ全部 
+ホンキにするオモイ重なり合い
+四六時中ボクのことしか
+考えられなくなればいいの
+
+千年万年 キミのうた
+年々流行って残れば
+永遠かもね キモチだけは
+何年経っても愛しているよ
+
+Baby Baby キミのために話をしよう 
+後悔しないように
+Baby Baby Baby 
+「今日は何してる？
+ご飯はちゃんと食べていますか？」
+
+Baby Baby ボクのために話をして 後悔しないように
+Hey Siri 教えてくれ 彼女がボクの運命の人だよね！？
+
+Daisy Daisy キミのハニカミ 花色ずっと 心残るように
+Maybe Maybe Maybe 恋と愛のうた こっから始まる予感Baby
+
+Baby Baby Baby Baby Baby ホンキでキミしかいないBaby
+四六時中キミに夢中！
+それ以外は考えられないの
+
+千年万年 キミのうた、
+年々流行って残れば
+永遠かもね キモチだけは
+何年経っても愛してるよHoney
+
+Baby Baby 愛し続ける 愛を知ったボクのために
+Baby Baby I see続ける 愛と知ったキミのために
+
+────────────────────
+
+【Credit】
+
+Music & Lyrics：りっくん
+Arranged by：メタリックセイメイ & Ayumi "Ojo" Matsui
+
+Illustration & Movie：あーきとーれぶ
+
+Mix & Mastering：Ayumi "Ojo" Matsui
+
+────────────────────
+
+【Profile】
+
+Guitar & Vocal：ユウジロウ
+Bass & Chorus：りっくん
+Drums：Toshi
+
+────────────────────
+
+▼ Official Website
+https://metallicseimei.ryzm.jp
+
+▼Instagram
+https://www.instagram.com/metallicseimei
+
+▼X
+https://twitter.com/metallicseimei
+
+#メタリックセイメイ #MusicVideo #邦ロック`
   },
   {
     title: "GRe4N BOYZ ショート動画「ピポ」",
