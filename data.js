@@ -229,105 +229,50 @@ Presented by 温泉同好会
 https://twitter.com/onsen_onmyou`
   },
   {
-    title: "kiyu「ジュリエット」Official Music Video",
+    title: "世界線 - クワガタP feat. 初音ミク",
     year: 2026,
-    youtubeId: "vo3qug1HFXs",
-    thumbnail: "images/79.jpg",
-    credit: "Artwork: 夕浪かもめ / Movie: あーきとれーぶ / Animation: 夕浪かもめ, あーきとれーぶ",
+    youtubeId: "HG8IHE2OKqo",
+    thumbnail: "images/124.jpg",
+    credit: "Music & Lyrics: クワガタP / Illustration & Animation: 寝薄 / Movie & Composite: あーきとれーぶ",
     roles: ["editing"],
-    description: `最後に残るのは匂いらしい
+    description: `Spotify pre-save: https://open.spotify.com/prerelease/5G2tRlnORn6ItrKEKUiLQp?si=81725fe74e38478f
 
-Streaming / Download
-https://orcd.co/kiyu_juliet
+16年ぶりの2ndフルアルバム「Route C」収録曲です。
 
-Instrumental : Coming soon…
+Route C  - クワガタP [2nd Album Teaser]
+https://youtu.be/e_jqwBkpk4Y
+https://kuwagatap.booth.pm/items/8981973
 
+Music & lyrics: クワガタP
+Illustration & Animation: 寝薄 https://x.com/mayura_nebo
+Movie & Composite: あーきとれーぶ https://x.com/architrave123
+Vocal: 初音ミク
 
-「ジュリエット」
+Off Vocal: WIP
 
-ねぇ　どうしても
-使いきれないアトマイザー
-今日も香りの中で色褪せた
-記憶を数えど指が足りない
+X(Twitter): https://x.com/kuwagatap
+Instagram:   https://www.instagram.com/kuwagata_p/ 
+TikTok:  https://www.tiktok.com/@kuwagatap
+Official Shop:  https://kuwagatap.booth.pm/
+Official Website: https://kuwagatower.com/`
+  },
+  {
+    title: "GRe4N BOYZ「愛唄」が12/4より先行配信スタート🎧❤️‍🔥新たなアレンジとともに、20年の時を経て、今、GRe4N BOYZ自身の歌声で再び届けます🛻",
+    year: 2026,
+    youtubeId: "__jm9xKIZ4M",
+    thumbnail: "images/125.jpg",
+    credit: "Movie: あーきとれーぶ",
+    roles: ["editing"],
+    description: `12/16(水)配信リリース
+セルフカバーアルバム『マタウタイタイ』より
+「愛唄」が12/4（金）より先行配信スタート🎧❤️‍🔥
 
-こんなにも悲しい心
-永遠に離れて　宵に落ちた
-「もしも」とまぐれの夢が消えない
-雨音混じりの匂いに咽せながら
-溺れながら息を吸った
+新たなアレンジとともに、
+20年の時を経て、
+今、GRe4N BOYZ自身の歌声で再び届けます🛻
 
-100万回の愛を抱いて
-君に歌うよ　ジュリエット
-今さら二人になれたとしたら
-どんな話をしよう
-
-将来のこと　逢った日のこと
-どうでもいいような会話もしよう
-許されないなら　生まれ変わっていい？
-醒めないで　夜明け
-
-無駄に揃った本も映画も
-ハマったもんじゃない
-嗚呼　染まってる
-君の好きな色でいたかった
-
-それがこんなにも　虚しいことと思わず
-一人になって　惨めになって
-君を探してしまう
-
-100万回の愛を抱いて
-君に歌うよ　ジュリエット
-今から君を奪えたとしたら
-どんな二人でいよう
-
-傘を捨てて　雨に打たれ
-わざと　まぶたを濡らしたい
-「ずぶ濡れだ」ってさ　困り笑ってる
-君の顔は　滲んで見えやしない
-
-止まらないこの想いはきっと
-街を巡って　夜空を照らす
-虹をかけてよ　嗚呼
-七色　すべての
-
-100万回の愛を抱いて
-君に歌うよ　ジュリエット
-今さら二人になれたとしたら
-どんな話をしよう
-
-365日のこと
-どうでもいい話だけしよう
-許されないなら　生まれ変わっていい？
-醒めないで　夜明け
-
-ねぇ　どうしても
-使いきれないアトマイザー
-今日も君が選んだ匂いが消えないまま
-息を吸う
-
-──────────────────────
-
-[Credit]
-Lyric : kiyu / 岡田一成
-Music : kiyu
-Arrangement : 赤山コウ
-(Guitar, All Other instruments & Programming)
-Recording, Mix, Mastering : 村松和哉(WAVE RIDER)
-
-[Music Video]
-Artwork : 夕浪かもめ
-Movie : あーきとれーぶ
-Animation : 夕浪かもめ, あーきとれーぶ
-
-──────────────────────
-
-[Official SNS]
-Instagram : https://www.instagram.com/kiyuyuki_y/
-
-[MAIL]
-kiyu.yoroshiku@gmail.com
-
-#kiyu #ジュリエット`
+🔗各配信サイト配信はこちら
+https://gre4nboyz.lnk.to/Aiuta`
   },
   {
     title: "エンドロール - クワガタP feat. 重音テト",
@@ -713,6 +658,107 @@ TikTok：  / atelierproject
 X：  / atelierproject_
 
 #アトリエプロジェクト #masa #都鳥 #あーきとれーぶ`
+  },
+  {
+    title: "kiyu「ジュリエット」Official Music Video",
+    year: 2026,
+    youtubeId: "vo3qug1HFXs",
+    thumbnail: "images/79.jpg",
+    credit: "Artwork: 夕浪かもめ / Movie: あーきとれーぶ / Animation: 夕浪かもめ, あーきとれーぶ",
+    roles: ["editing"],
+    description: `最後に残るのは匂いらしい
+
+Streaming / Download
+https://orcd.co/kiyu_juliet
+
+Instrumental : Coming soon…
+
+
+「ジュリエット」
+
+ねぇ　どうしても
+使いきれないアトマイザー
+今日も香りの中で色褪せた
+記憶を数えど指が足りない
+
+こんなにも悲しい心
+永遠に離れて　宵に落ちた
+「もしも」とまぐれの夢が消えない
+雨音混じりの匂いに咽せながら
+溺れながら息を吸った
+
+100万回の愛を抱いて
+君に歌うよ　ジュリエット
+今さら二人になれたとしたら
+どんな話をしよう
+
+将来のこと　逢った日のこと
+どうでもいいような会話もしよう
+許されないなら　生まれ変わっていい？
+醒めないで　夜明け
+
+無駄に揃った本も映画も
+ハマったもんじゃない
+嗚呼　染まってる
+君の好きな色でいたかった
+
+それがこんなにも　虚しいことと思わず
+一人になって　惨めになって
+君を探してしまう
+
+100万回の愛を抱いて
+君に歌うよ　ジュリエット
+今から君を奪えたとしたら
+どんな二人でいよう
+
+傘を捨てて　雨に打たれ
+わざと　まぶたを濡らしたい
+「ずぶ濡れだ」ってさ　困り笑ってる
+君の顔は　滲んで見えやしない
+
+止まらないこの想いはきっと
+街を巡って　夜空を照らす
+虹をかけてよ　嗚呼
+七色　すべての
+
+100万回の愛を抱いて
+君に歌うよ　ジュリエット
+今さら二人になれたとしたら
+どんな話をしよう
+
+365日のこと
+どうでもいい話だけしよう
+許されないなら　生まれ変わっていい？
+醒めないで　夜明け
+
+ねぇ　どうしても
+使いきれないアトマイザー
+今日も君が選んだ匂いが消えないまま
+息を吸う
+
+──────────────────────
+
+[Credit]
+Lyric : kiyu / 岡田一成
+Music : kiyu
+Arrangement : 赤山コウ
+(Guitar, All Other instruments & Programming)
+Recording, Mix, Mastering : 村松和哉(WAVE RIDER)
+
+[Music Video]
+Artwork : 夕浪かもめ
+Movie : あーきとれーぶ
+Animation : 夕浪かもめ, あーきとれーぶ
+
+──────────────────────
+
+[Official SNS]
+Instagram : https://www.instagram.com/kiyuyuki_y/
+
+[MAIL]
+kiyu.yoroshiku@gmail.com
+
+#kiyu #ジュリエット`
   },
   {
     title: "blend house - すだち (Prod. edbl) [Animated Music Video]",
