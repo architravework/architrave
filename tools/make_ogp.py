@@ -31,8 +31,10 @@ def make_work_images():
         im = Image.alpha_composite(im.convert("RGBA"), overlay).convert("RGB")
         draw = ImageDraw.Draw(im)
         # Wrap the title by measured width (1080px), at most 2 lines
+        # Emoji are not in Yu Gothic and would render as boxes: drop them (the title in data.js stays as is)
+        title = "".join(c for c in w["title"] if ord(c) < 0x1F000 and ord(c) not in (0xFE0F, 0x200D, 0x2764))
         lines, cur = [], ""
-        for ch in w["title"]:
+        for ch in title:
             if cur and probe.textlength(cur + ch, font=title_font) > 1080:
                 lines.append(cur)
                 cur = ""
