@@ -372,7 +372,7 @@ TikTok：https://www.tiktok.com/@piano.kanon3
     youtubeId: "Bt9rnIVWa-8",
     thumbnail: "images/123.jpg",
     credit: "Music & Lyrics: りっくん / Arranged by: メタリックセイメイ & Ayumi \"Ojo\" Matsui / Illustration & Movie: あーきとれーぶ",
-    roles: ["director", "editing", "illustration"],
+    roles: ["director", "animation", "editing", "illustration"],
     description: `メタリックセイメイ「デイジークレイジー」Music Video
 
 ────────────────────
