@@ -1,4 +1,7 @@
 const galleryWorks = [
+  { title: "【温泉同好会】源泉掛け流しvol.2 〜夢現〜 ジャケットイラスト", category: "work", year: 2026, image: "gallery-images/33.jpg", fullImage: "gallery-images-full/33.jpg" },
+  { title: "【温泉同好会】源泉掛け流しvol.2 〜夢現〜 ジャケットイラスト", category: "work", year: 2026, image: "gallery-images/34.jpg", fullImage: "gallery-images-full/34.jpg" },
+  { title: "【温泉同好会】足湯 Vol.5〜夜想曲〜 イラスト", category: "work", year: 2026, image: "gallery-images/35.jpg", fullImage: "gallery-images-full/35.jpg" },
   { title: "SMA声優オーディション アニストテレスvol.10 イラスト", category: "work", year: 2024, image: "gallery-images/27.jpg", fullImage: "gallery-images-full/27.jpg" },
   { title: "足湯 Vol.3〜豊穣〜 ジャケットイラスト", category: "work", year: 2024, image: "gallery-images/30.jpg", fullImage: "gallery-images-full/30.jpg" },
   { title: "。明日はきっと雨 グッズイラスト", category: "work", year: 2024, image: "gallery-images/31.jpg", fullImage: "gallery-images-full/31.jpg" },
